@@ -7,3 +7,5 @@
 Bounty: https://make.fun/bounty/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104
 
 Post: https://x.com/ccttye/status/2136865092058988758
+
+[Enter this bounty on make.fun](https://make.fun/bounty/u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104)
